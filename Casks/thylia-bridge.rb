@@ -1,6 +1,6 @@
 cask "thylia-bridge" do
-  version "1.0.0"
-  sha256 "823d349ce5966371c3915657fb4b454a14b3c50903b62cbe667b3be4f6a89e29"
+  version "1.1.0"
+  sha256 "ed5a40c95f4549df2550325cd72edf20ae1bb5720562038c46b0f3afc5b29e7b"
 
   url "https://thylia.com/bridge/ThyliaBridge-#{version}.dmg"
   name "Thylia Bridge"
