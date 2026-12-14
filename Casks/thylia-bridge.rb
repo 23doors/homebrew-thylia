@@ -7,6 +7,13 @@ cask "thylia-bridge" do
   desc "Local agent companion for Thylia"
   homepage "https://thylia.com/bridge"
 
+  livecheck do
+    url "https://thylia.com/bridge/latest.json"
+    strategy :json do |json|
+      json["version"]
+    end
+  end
+
   depends_on macos: :sonoma
 
   # SMAppService needs the installing user's Login Items context. Homebrew 7's
